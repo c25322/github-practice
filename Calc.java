@@ -6,7 +6,7 @@ public class Calc{
         return a + b;
     }
 
-    public static int min(int a, int b){
+    public static int sub(int a, int b){
         return a - b;
     }
 
@@ -16,6 +16,6 @@ public class Calc{
         int b = stdIn.nextInt();
 
         System.out.println("和：" + add(a, b));
-        System.out.println("差：" + min(a, b));
+        System.out.println("差：" + sub(a, b));
     }
 }
