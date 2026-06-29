@@ -12,5 +12,5 @@ jobs:
     - uses: actions/first-interaction@v1
       with:
         repo-token: ${{ secrets.GITHUB_TOKEN }}
-        issue-message: "初めてのイジュー"
-        pr-message: "初めてのプルリク"
+        issue-message: '初めてのイジュー'
+        pr-message: '初めてのプルリク'
